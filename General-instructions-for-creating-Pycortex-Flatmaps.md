@@ -26,7 +26,7 @@ python make_ROI.py --roi-format 'surf'
 to call pycortex, which opens Inkscape so that you can draw the ROIs.
 After the python file is run, Inkscape will automatically open with activation related to one ROI showing on the flatmap (as shown in the screenshot below). The buttons in red square are what you need to click to get into drawing mode and selection mode. The red boundary on the flatmap shows how an ROI can be drawn. After the boundary is drawn, it should be in the layer in `rois > shapes`. The boundary should appear/disappear while you click the eye symbol. After each ROI is drawn, click `save` on the right side bar, close the application window, and a new ROI related activation will show up. Repeat the process until all ROIs are drawn.
 
-![Inkscape](inkscape.png)
+![inkscape](https://drive.google.com/file/d/12vH4ivy_qLsAW5qy8zGCo7hnOK7W_v_6/view?usp=share_link)
 
 ## Generating cortical mask and extract cortical voxels
 Run `extract_cortical_voxels.py` that loads the preprocess data, and masks them. Data will be output in the format of (# of image) X (# of cortical voxels)
