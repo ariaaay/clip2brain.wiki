@@ -18,6 +18,7 @@ cortex.freesurfer.import_flat('subj01', 'full')
 ```
 
 ## Drawing ROIs
+1. Put functional localizer data into a local folder. (e.g. `./roi_data/subj01/floc-bodies.nii.gz`)
 1. `cd src`, then run `make_ROI.sh` to reslice ROIs in functional space and also project to surface.
 2. Run 
 ```bash
