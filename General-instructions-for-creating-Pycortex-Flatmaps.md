@@ -18,7 +18,7 @@ cortex.freesurfer.import_flat('subj01', 'full')
 ```
 
 ## Drawing ROIs
-1. Run `make_ROI.sh` to reslice ROIs in functional space and also project to surface.
+1. `cd src`, then run `make_ROI.sh` to reslice ROIs in functional space and also project to surface.
 2. Run 
 ```bash
 python make_ROI.py --roi-format 'surf'
