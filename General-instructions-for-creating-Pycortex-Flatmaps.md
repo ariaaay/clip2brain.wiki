@@ -1,6 +1,6 @@
 ## Cut the cortical surface to make the flat map
 1. Set environement Variables of `$SUBJECTS_DIR`. e.g. `.../NSD/derivatives/freesurfer_pycortex`
-2. In terminal, for specific subject, e.g., subject `sub-CSI3`, run 
+2. In terminal, for specific subject, e.g., subject `subj01`, run 
 ```bash
 tksurfer subj01 lh inflated
 ``` 
