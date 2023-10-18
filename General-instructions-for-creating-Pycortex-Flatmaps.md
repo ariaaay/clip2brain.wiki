@@ -29,8 +29,5 @@ After the python file is run, Inkscape will automatically open with activation r
 
 ![inkscape](https://github.com/ariaaay/clip2brain/blob/main/inkscape.png)
 
-## Generating cortical mask and extract cortical voxels
-Run `extract_cortical_voxels.py` that loads the preprocess data, and masks them. Data will be output in the format of (# of image) X (# of cortical voxels)
-
 ## Visualize results on Pycortex
 Run `visualize_in_pycortex.py` to make volumes out of data and visualize them in the interactive WebGL Viewer.
